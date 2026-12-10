@@ -30,6 +30,3 @@ Open the project folder in Visual Studio Code.
 Open index.html in your browser or use the Live Server extension.
 
 
-Copyright
-
-© 2026 Birds Nest. All Rights Rese
